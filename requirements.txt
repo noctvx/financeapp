@@ -1,0 +1,10 @@
+# Nenhuma dependência externa necessária
+# A aplicação usa apenas bibliotecas padrão do Python 3.8+
+# 
+# Bibliotecas padrão usadas:
+# - dataclasses: Modelos de dados
+# - datetime: Manipulação de datas
+# - enum: Tipos de transação
+# - decimal: Cálculos monetários com precisão
+# - typing: Type hints
+# - unittest: Testes unitários
